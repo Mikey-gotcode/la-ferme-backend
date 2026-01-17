@@ -1,0 +1,239 @@
+StartFontMetrics 4.1
+Notice Converted by PHP-font-lib
+Comment https://github.com/dompdf/php-font-lib
+EncodingScheme FontSpecific
+Copyright Copyright  2010 by Ryoichi Tsunekawa. All rights reserved.
+FontName Bebas Neue Regular
+FontSubfamily Regular
+UniqueID RyoichiTsunekawa: Bebas Neue Regular: 2014
+FullName Bebas Neue Regular Regular
+Version Version 001.003
+PostScriptName BebasNeueRegular
+Trademark Please refer to the Copyright section for the font trademark attribution notices.
+Manufacturer Ryoichi Tsunekawa
+Designer Ryoichi Tsunekawa
+Description Copyright (c) 2010 by Ryoichi Tsunekawa. All rights reserved.
+FontDesignerURL http://dharmatype.com
+LicenseURL http://dharmatype.com
+PreferredFamily Bebas Neue
+Weight Medium
+ItalicAngle 0
+IsFixedPitch false
+UnderlineThickness 50
+UnderlinePosition -85
+FontHeightOffset 0
+Ascender 750
+Descender -250
+FontBBox 0 -149 820 887
+StartCharMetrics 210
+U 0 ; WX 1000 ; N glyph1 ; G 1
+U 13 ; WX 1000 ; N uni000D ; G 2
+U 32 ; WX 155 ; N space ; G 3
+U 33 ; WX 158 ; N exclam ; G 4
+U 34 ; WX 265 ; N quotedbl ; G 5
+U 35 ; WX 412 ; N numbersign ; G 6
+U 36 ; WX 387 ; N dollar ; G 7
+U 37 ; WX 616 ; N percent ; G 8
+U 38 ; WX 408 ; N ampersand ; G 9
+U 39 ; WX 151 ; N quotesingle ; G 10
+U 40 ; WX 241 ; N parenleft ; G 11
+U 41 ; WX 241 ; N parenright ; G 12
+U 42 ; WX 395 ; N asterisk ; G 13
+U 43 ; WX 392 ; N plus ; G 14
+U 44 ; WX 160 ; N comma ; G 15
+U 45 ; WX 265 ; N hyphen ; G 16
+U 46 ; WX 155 ; N period ; G 17
+U 47 ; WX 376 ; N slash ; G 18
+U 48 ; WX 389 ; N zero ; G 19
+U 49 ; WX 338 ; N one ; G 20
+U 50 ; WX 387 ; N two ; G 21
+U 51 ; WX 387 ; N three ; G 22
+U 52 ; WX 400 ; N four ; G 23
+U 53 ; WX 387 ; N five ; G 24
+U 54 ; WX 389 ; N six ; G 25
+U 55 ; WX 387 ; N seven ; G 26
+U 56 ; WX 392 ; N eight ; G 27
+U 57 ; WX 389 ; N nine ; G 28
+U 58 ; WX 155 ; N colon ; G 29
+U 59 ; WX 160 ; N semicolon ; G 30
+U 60 ; WX 383 ; N less ; G 31
+U 61 ; WX 350 ; N equal ; G 32
+U 62 ; WX 383 ; N greater ; G 33
+U 63 ; WX 361 ; N question ; G 34
+U 64 ; WX 689 ; N at ; G 35
+U 65 ; WX 422 ; N A ; G 36
+U 66 ; WX 392 ; N B ; G 37
+U 67 ; WX 380 ; N C ; G 38
+U 68 ; WX 396 ; N D ; G 39
+U 69 ; WX 360 ; N E ; G 40
+U 70 ; WX 340 ; N F ; G 41
+U 71 ; WX 383 ; N G ; G 42
+U 72 ; WX 408 ; N H ; G 43
+U 73 ; WX 158 ; N I ; G 44
+U 74 ; WX 255 ; N J ; G 45
+U 75 ; WX 409 ; N K ; G 46
+U 76 ; WX 337 ; N L ; G 47
+U 77 ; WX 523 ; N M ; G 48
+U 78 ; WX 409 ; N N ; G 49
+U 79 ; WX 389 ; N O ; G 50
+U 80 ; WX 374 ; N P ; G 51
+U 81 ; WX 402 ; N Q ; G 52
+U 82 ; WX 394 ; N R ; G 53
+U 83 ; WX 372 ; N S ; G 54
+U 84 ; WX 363 ; N T ; G 55
+U 85 ; WX 387 ; N U ; G 56
+U 86 ; WX 418 ; N V ; G 57
+U 87 ; WX 583 ; N W ; G 58
+U 88 ; WX 435 ; N X ; G 59
+U 89 ; WX 406 ; N Y ; G 60
+U 90 ; WX 379 ; N Z ; G 61
+U 91 ; WX 242 ; N bracketleft ; G 62
+U 92 ; WX 376 ; N backslash ; G 63
+U 93 ; WX 242 ; N bracketright ; G 64
+U 94 ; WX 403 ; N asciicircum ; G 65
+U 95 ; WX 507 ; N underscore ; G 66
+U 96 ; WX 223 ; N grave ; G 67
+U 97 ; WX 422 ; N a ; G 68
+U 98 ; WX 392 ; N b ; G 69
+U 99 ; WX 380 ; N c ; G 70
+U 100 ; WX 396 ; N d ; G 71
+U 101 ; WX 360 ; N e ; G 72
+U 102 ; WX 340 ; N f ; G 73
+U 103 ; WX 383 ; N g ; G 74
+U 104 ; WX 408 ; N h ; G 75
+U 105 ; WX 158 ; N i ; G 76
+U 106 ; WX 255 ; N j ; G 77
+U 107 ; WX 409 ; N k ; G 78
+U 108 ; WX 337 ; N l ; G 79
+U 109 ; WX 523 ; N m ; G 80
+U 110 ; WX 409 ; N n ; G 81
+U 111 ; WX 389 ; N o ; G 82
+U 112 ; WX 371 ; N p ; G 83
+U 113 ; WX 392 ; N q ; G 84
+U 114 ; WX 394 ; N r ; G 85
+U 115 ; WX 372 ; N s ; G 86
+U 116 ; WX 360 ; N t ; G 87
+U 117 ; WX 387 ; N u ; G 88
+U 118 ; WX 418 ; N v ; G 89
+U 119 ; WX 583 ; N w ; G 90
+U 120 ; WX 435 ; N x ; G 91
+U 121 ; WX 406 ; N y ; G 92
+U 122 ; WX 379 ; N z ; G 93
+U 123 ; WX 257 ; N braceleft ; G 94
+U 124 ; WX 373 ; N bar ; G 95
+U 125 ; WX 257 ; N braceright ; G 96
+U 126 ; WX 396 ; N asciitilde ; G 97
+U 160 ; WX 155 ; N uni00A0 ; G 98
+U 162 ; WX 387 ; N cent ; G 99
+U 163 ; WX 391 ; N sterling ; G 100
+U 165 ; WX 414 ; N yen ; G 101
+U 168 ; WX 219 ; N dieresis ; G 102
+U 169 ; WX 742 ; N copyright ; G 103
+U 171 ; WX 320 ; N guillemotleft ; G 104
+U 173 ; WX 265 ; N uni00AD ; G 105
+U 174 ; WX 742 ; N registered ; G 106
+U 180 ; WX 223 ; N acute ; G 107
+U 184 ; WX 249 ; N cedilla ; G 108
+U 187 ; WX 320 ; N guillemotright ; G 109
+U 710 ; WX 250 ; N circumflex ; G 110
+U 730 ; WX 234 ; N ring ; G 111
+U 732 ; WX 256 ; N tilde ; G 112
+U 1025 ; WX 360 ; N afii10023 ; G 113
+U 1040 ; WX 422 ; N afii10017 ; G 114
+U 1041 ; WX 401 ; N afii10018 ; G 115
+U 1042 ; WX 392 ; N afii10019 ; G 116
+U 1043 ; WX 356 ; N afii10020 ; G 117
+U 1044 ; WX 489 ; N afii10021 ; G 118
+U 1045 ; WX 360 ; N afii10022 ; G 119
+U 1046 ; WX 613 ; N afii10024 ; G 120
+U 1047 ; WX 387 ; N afii10025 ; G 121
+U 1048 ; WX 409 ; N afii10026 ; G 122
+U 1049 ; WX 410 ; N afii10027 ; G 123
+U 1050 ; WX 409 ; N afii10028 ; G 124
+U 1051 ; WX 444 ; N afii10029 ; G 125
+U 1052 ; WX 523 ; N afii10030 ; G 126
+U 1053 ; WX 408 ; N afii10031 ; G 127
+U 1054 ; WX 389 ; N afii10032 ; G 128
+U 1055 ; WX 408 ; N afii10033 ; G 129
+U 1056 ; WX 371 ; N afii10034 ; G 130
+U 1057 ; WX 380 ; N afii10035 ; G 131
+U 1058 ; WX 372 ; N afii10036 ; G 132
+U 1059 ; WX 417 ; N afii10037 ; G 133
+U 1060 ; WX 569 ; N afii10038 ; G 134
+U 1061 ; WX 435 ; N afii10039 ; G 135
+U 1062 ; WX 455 ; N afii10040 ; G 136
+U 1063 ; WX 401 ; N afii10041 ; G 137
+U 1064 ; WX 581 ; N afii10042 ; G 138
+U 1065 ; WX 622 ; N afii10043 ; G 139
+U 1066 ; WX 438 ; N afii10044 ; G 140
+U 1067 ; WX 532 ; N afii10045 ; G 141
+U 1068 ; WX 381 ; N afii10046 ; G 142
+U 1069 ; WX 380 ; N afii10047 ; G 143
+U 1070 ; WX 575 ; N afii10048 ; G 144
+U 1071 ; WX 394 ; N afii10049 ; G 145
+U 1072 ; WX 422 ; N afii10065 ; G 146
+U 1073 ; WX 401 ; N afii10066 ; G 147
+U 1074 ; WX 392 ; N afii10067 ; G 148
+U 1075 ; WX 356 ; N afii10068 ; G 149
+U 1076 ; WX 489 ; N afii10069 ; G 150
+U 1077 ; WX 360 ; N afii10070 ; G 151
+U 1078 ; WX 613 ; N afii10072 ; G 152
+U 1079 ; WX 387 ; N afii10073 ; G 153
+U 1080 ; WX 409 ; N afii10074 ; G 154
+U 1081 ; WX 410 ; N afii10075 ; G 155
+U 1082 ; WX 409 ; N afii10076 ; G 156
+U 1083 ; WX 444 ; N afii10077 ; G 157
+U 1084 ; WX 523 ; N afii10078 ; G 158
+U 1085 ; WX 408 ; N afii10079 ; G 159
+U 1086 ; WX 389 ; N afii10080 ; G 160
+U 1087 ; WX 408 ; N afii10081 ; G 161
+U 1088 ; WX 371 ; N afii10082 ; G 162
+U 1089 ; WX 380 ; N afii10083 ; G 163
+U 1090 ; WX 372 ; N afii10084 ; G 164
+U 1091 ; WX 417 ; N afii10085 ; G 165
+U 1092 ; WX 569 ; N afii10086 ; G 166
+U 1093 ; WX 435 ; N afii10087 ; G 167
+U 1094 ; WX 455 ; N afii10088 ; G 168
+U 1095 ; WX 401 ; N afii10089 ; G 169
+U 1096 ; WX 581 ; N afii10090 ; G 170
+U 1097 ; WX 622 ; N afii10091 ; G 171
+U 1098 ; WX 438 ; N afii10092 ; G 172
+U 1099 ; WX 532 ; N afii10093 ; G 173
+U 1100 ; WX 381 ; N afii10094 ; G 174
+U 1101 ; WX 380 ; N afii10095 ; G 175
+U 1102 ; WX 575 ; N afii10096 ; G 176
+U 1103 ; WX 394 ; N afii10097 ; G 177
+U 1105 ; WX 360 ; N afii10071 ; G 178
+U 8192 ; WX 443 ; N uni2000 ; G 179
+U 8193 ; WX 887 ; N uni2001 ; G 180
+U 8194 ; WX 443 ; N uni2002 ; G 181
+U 8195 ; WX 887 ; N uni2003 ; G 182
+U 8196 ; WX 295 ; N uni2004 ; G 183
+U 8197 ; WX 222 ; N uni2005 ; G 184
+U 8198 ; WX 147 ; N uni2006 ; G 185
+U 8199 ; WX 147 ; N uni2007 ; G 186
+U 8200 ; WX 111 ; N uni2008 ; G 187
+U 8201 ; WX 177 ; N uni2009 ; G 188
+U 8202 ; WX 49 ; N uni200A ; G 189
+U 8208 ; WX 265 ; N uni2010 ; G 190
+U 8209 ; WX 265 ; N uni2011 ; G 191
+U 8210 ; WX 265 ; N figuredash ; G 192
+U 8211 ; WX 458 ; N endash ; G 193
+U 8212 ; WX 833 ; N emdash ; G 194
+U 8216 ; WX 160 ; N quoteleft ; G 195
+U 8217 ; WX 160 ; N quoteright ; G 196
+U 8218 ; WX 160 ; N quotesinglbase ; G 197
+U 8220 ; WX 271 ; N quotedblleft ; G 198
+U 8221 ; WX 271 ; N quotedblright ; G 199
+U 8222 ; WX 274 ; N quotedblbase ; G 200
+U 8226 ; WX 328 ; N bullet ; G 201
+U 8230 ; WX 379 ; N ellipsis ; G 202
+U 8239 ; WX 177 ; N uni202F ; G 203
+U 8249 ; WX 183 ; N guilsinglleft ; G 204
+U 8250 ; WX 183 ; N guilsinglright ; G 205
+U 8287 ; WX 222 ; N uni205F ; G 206
+U 8364 ; WX 397 ; N Euro ; G 207
+U 8482 ; WX 583 ; N trademark ; G 208
+U 9724 ; WX 700 ; N uni25FC ; G 209
+EndCharMetrics
+EndFontMetrics

@@ -1,0 +1,67 @@
+<VirtualHost *:80>
+    ServerName naikula.co.ke
+    ServerAlias www.naikula.co.ke
+
+    RewriteEngine On
+    # Redirect all HTTP to HTTPS
+    RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [L,R=301]
+</VirtualHost>
+
+<VirtualHost *:443>
+    ServerName naikula.co.ke
+    ServerAlias www.naikula.co.ke
+
+    # SSL Configuration
+    SSLEngine On
+    Include /etc/letsencrypt/options-ssl-apache.conf
+    SSLCertificateFile /etc/letsencrypt/live/naikula.co.ke/fullchain.pem
+    SSLCertificateKeyFile /etc/letsencrypt/live/naikula.co.ke/privkey.pem
+
+    # --------------------------------------------------------
+    # 1. API ALIAS: Laravel (Backend)
+    # --------------------------------------------------------
+    # Maps the /api URL to the Laravel public directory.
+    ProxyPassMatch "^/api/(.*)$" "unix:/run/php/php8.3-fpm.sock|fcgi://localhost/var/www/naikula/public/index.php/$1"
+    
+    # Optional: Alias /api/ public folder for direct access to public assets like storage/
+    Alias /api/storage /var/www/naikula/public/storage 
+
+    <Directory /var/www/naikula/public>
+        # Only needed for the /api/storage alias, no rewrite logic here.
+        Options Indexes FollowSymLinks
+        AllowOverride All
+        Require all granted
+    </Directory>
+
+    # --------------------------------------------------------
+    # 2. PRIMARY DOCUMENT ROOT: Vue.js (Frontend)
+    # --------------------------------------------------------
+    # We point the root domain directly to the Vue build folder.
+    DocumentRoot /var/www/naikula-frontend/dist
+
+    <Directory /var/www/naikula-frontend/dist>
+        Options Indexes FollowSymLinks
+        AllowOverride All
+        Require all granted
+
+        # Vue SPA Rewrite Logic
+        RewriteEngine On
+        
+        # If the requested file (like a JS/CSS asset) exists, serve it and stop
+        RewriteCond %{REQUEST_FILENAME} -f [OR]
+        RewriteCond %{REQUEST_FILENAME} -d
+        RewriteRule ^ - [L]
+
+        # All other paths (SPA routes) fall back to index.html
+        RewriteRule ^ index.html [L]
+    </Directory>
+    
+    # --------------------------------------------------------
+    # 3. GLOBAL REWRITE RULES (Removed duplicate/conflicting rules)
+    # --------------------------------------------------------
+    # No further global RewriteEngine is needed here.
+
+    # Logging
+    ErrorLog ${APACHE_LOG_DIR}/naikula_error.log
+    CustomLog ${APACHE_LOG_DIR}/naikula_access.log combined
+</VirtualHost>
